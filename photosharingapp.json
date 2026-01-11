@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+input, textarea {
+    width: 300px;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    padding: 8px 15px;
+    margin-top: 10px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Creator Upload</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Creator Upload Page</h1>
+
+<input placeholder="Title"><br>
+<textarea placeholder="Caption"></textarea><br>
+<input placeholder="Location"><br>
+<input type="file"><br>
+
+<button onclick="upload()">Upload</button>
+
+<script>
+function upload() {
+    alert("Photo uploaded (demo only)");
+}
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Consumer View</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Photo Feed</h1>
+
+<div class="card">
+    <h3>Mountain Trip</h3>
+    <p>Beautiful hike</p>
+    <p>📍 Alps</p>
+    <button onclick="rate()">⭐ Rate</button>
+    <button onclick="comment()">💬 Comment</button>
+</div>
+
+<div class="card">
+    <h3>Beach Day</h3>
+    <p>Sunny beach</p>
+    <p>📍 Goa</p>
+    <button onclick="rate()">⭐ Rate</button>
+    <button onclick="comment()">💬 Comment</button>
+</div>
+
+<script>
+function rate() {
+    alert("Thanks for rating!");
+}
+function comment() {
+    alert("Comment added!");
+}
+</script>
+
+</body>
+</html>
